@@ -1,4 +1,4 @@
-**NOTE: These instructions are still a WIP! They will be fleshed out soon.**
+**NOTE: These instructions are still a WIP! They will be finished soon.**
 
 Pairist is a simple Firebase app. This means it is easy for your team/organization to deploy their own Pairist! 
 
@@ -19,7 +19,6 @@ Follow the steps below to learn how. It should only take about 10 minutes.
 
     - Install Node/npm, if you don't already have them. There are lots of ways to do this, but some options are listed [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
     - Install Yarn, as described [here](https://classic.yarnpkg.com/en/docs/install/).
-    - Use Yarn to install project dependencies: `cd ~/workspace/pairist && yarn`
 
 1. **Install the Firebase CLI & target new Firebase project.**
 
@@ -29,3 +28,5 @@ Follow the steps below to learn how. It should only take about 10 minutes.
    - Run `firebase use <your-project-id>` to target your new project.
 
 1. **Run the deploy script.**
+
+**NOTE: These instructions are still a WIP! They will be finished soon.**
