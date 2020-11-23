@@ -4,13 +4,14 @@ Follow the steps below to learn how. It should only take about 10 minutes.
 
 # How to deploy
 
-1. **Setup a Firebase project for your Pairist instance.**
+1. **Set up a Firebase project for your Pairist instance.**
 
     - Go to the [Firebase console](https://console.firebase.google.com/u/0/) and add a new project.
     - From the console, create a new Realtime Database for your project. You can leave it in "Locked" mode.
     - Find the authentication page, click "Get started", and enable the "Email/Password" sign-in method.
     - Find the billing page and upgrade your project to the **"Blaze - pay as you go"** plan.
-    - From the project settings > service accounts tab, generate a new service account key and download the JSON file.
+    - Under project settings, set a "Public-facing name" for your project (e.g. "MyOrg's Pairist").
+    - From the project settings > service accounts tab, generate a new service account key and save the JSON file somewhere secure. You will need this for deploying!
 
 1. **Clone the Pairist repo.**
 
