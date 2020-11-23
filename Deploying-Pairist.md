@@ -4,7 +4,7 @@ Follow the steps below to learn how. It should only take about 10 minutes.
 
 # How to deploy
 
-1. **Make a Firebase project for your Pairist instance.** This will contain all resource and allow admin access.
+1. **Make a Firebase project for your Pairist instance.**
 
     - Go to the [Firebase console](https://console.firebase.google.com/u/0/) and add a new project.
     - From the console, create a new Realtime Database for your project. You can leave it in "Locked" mode.
