@@ -4,10 +4,11 @@ Follow the steps below to learn how. It should only take about 10 minutes.
 
 # How to deploy
 
-1. **Make a Firebase project for your Pairist instance.**
+1. **Setup a Firebase project for your Pairist instance.**
 
     - Go to the [Firebase console](https://console.firebase.google.com/u/0/) and add a new project.
     - From the console, create a new Realtime Database for your project. You can leave it in "Locked" mode.
+    - Find the authentication page, click "Get started", and enable the "Email/Password" sign-in method.
     - Find the billing page and upgrade your project to the **"Blaze - pay as you go"** plan.
     - From the project settings > service accounts tab, generate a new service account key and download the JSON file.
 
@@ -32,6 +33,7 @@ Follow the steps below to learn how. It should only take about 10 minutes.
    - Run `yarn deploy` from the repo directory with the following environment variables set:
         - `PAIRIST_PROJECT_ID`: this is your project ID (the one you used for `firebase use <your-project-id>`)
         - `PAIRIST_SERVICE_ACCOUNT_PATH`: path to service account key JSON file for your project
+        - `PAIRIST_FIREBASE_API_KEY`: can be found in the Firebase console, under project settings
 
 # Troubleshooting
 
