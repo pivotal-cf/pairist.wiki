@@ -1,5 +1,3 @@
-**NOTE: These instructions are still a WIP! They will be finished soon.**
-
 Pairist is a simple Firebase app. This means it is easy for your team/organization to deploy their own Pairist! 
 
 Follow the steps below to learn how. It should only take about 10 minutes.
@@ -10,6 +8,8 @@ Follow the steps below to learn how. It should only take about 10 minutes.
 
     - Go to the [Firebase console](https://console.firebase.google.com/u/0/) and add a new project.
     - From the console, create a new Realtime Database for your project. You can leave it in "Locked" mode.
+    - Find the billing page and upgrade your project to the **"Blaze - pay as you go"** plan.
+    - From the project settings > service accounts tab, generate a new service account key and download the JSON file.
 
 1. **Clone the Pairist repo.**
 
@@ -29,4 +29,11 @@ Follow the steps below to learn how. It should only take about 10 minutes.
 
 1. **Run the deploy script.**
 
-**NOTE: These instructions are still a WIP! They will be finished soon.**
+   - Run `yarn deploy` from the repo directory with the following environment variables set:
+        - `PAIRIST_PROJECT_ID`: this is your project ID (the one you used for `firebase use <your-project-id>`)
+        - `PAIRIST_SERVICE_ACCOUNT_PATH`: path to service account key JSON file for your project
+
+# Troubleshooting
+
+- **Problem:** You get an error when deploying like: `Error: HTTP Error: 400, Billing account for project '___' is not found. Billing must be enabled for activation of service(s) 'cloudbuild.googleapis.com,containerregistry.googleapis.com' to proceed.`
+    - **Solution:** In the Firebase console, make sure your project is set to the "Blaze - pay as you go" plan, not the free plan. 
