@@ -1,4 +1,4 @@
-Due to increasing maintenance costs, and to make this project more maintainable in the long run, we have decided to shut down the instance that lives at pair.ist.
+Due to increasing maintenance costs, and to make this project more maintainable in the long run, we have decided to shut down the instance that lives at pair.ist on February 1, 2021.
 
 Since the beginning of the Pairist project, there has been a single instance hosted at pair.ist. The design of Pairist v1 made it very difficult to have more than one instance, since several implementation details were tied to this domain name.
 
