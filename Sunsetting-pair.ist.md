@@ -6,4 +6,4 @@ Pairist v2 was designed from the ground up to be self-deployed (and comes with [
 
 For instructions on deploying Pairist v2, see the [docs](https://github.com/pivotal-cf/pairist/tree/v2/docs).
 
-If you are on a VMware team, see the #pairist channel in VMware Slack for discussion and info about shared VMware Pairist instances.
+If you are on a VMware team, see the [#pairist channel in VMware Slack](https://vmware.slack.com/archives/CBHHYDE15) for discussion and info about shared VMware Pairist instances.
