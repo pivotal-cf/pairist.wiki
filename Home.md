@@ -1,1 +1,1 @@
-Welcome to the pairist wiki!
+Welcome to the Pairist wiki!
